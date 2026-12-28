@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "@id": "#libertatem-recuperare-2027",
+  "name": "Libertatem recuperare",
+  "alternateName": [
+    "Recouvrer la liberté",
+    "Ritrovare la libertà",
+    "To regain freedom"
+  ],
+  "dateCreated": "2027",
+  "artform": "Digital Art",
+  "genre": "Création culturelle multidisciplinaire",
+  "artMedium": [
+    "AI-generated digital image",
+    "Digital print on canvas"
+  ],
+  "artworkSurface": "Canvas",
+  "width": {
+    "@type": "QuantitativeValue",
+    "value": 90,
+    "unitText": "cm"
+  },
+  "height": {
+    "@type": "QuantitativeValue",
+    "value": 60,
+    "unitText": "cm"
+  },
+  "isBasedOn": {
+    "@type": "DigitalDocument",
+    "name": "Author-written image-generation prompt",
+    "numberOfPages": 7,
+    "description": "Seven-page prompt specifying every detail of the final image",
+    "author": {
+      "@id": "https://orcid.org/0009-0007-4714-1627"
+    }
+  },
+  "description": [
+    {
+      "@language": "fr",
+      "@value": "Éternel recommencement des générations."
+    },
+    {
+      "@language": "it",
+      "@value": "Eterno ricominciare delle generazioni."
+    },
+    {
+      "@language": "en",
+      "@value": "Eternal renewal from generation to generation."
+    }
+  ],
+  "keywords": [
+    "Faith",
+    "Memory",
+    "Art",
+    "Creation",
+    "Birth",
+    "Motherhood",
+    "Franco-Italian heritage",
+    "Five generations",
+    "Artificial intelligence"
+  ],
+  "creator": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0007-4714-1627",
+    "name": "Stefano Dorian Franco",
+    "alternateName": "Stefano Dorian Franco-Bora degli Franchi da Ceva ed La Briga",
+    "birthDate": "1973-09-09",
+    "birthPlace": {
+      "@type": "Place",
+      "name": "Paris, France"
+    },
+    "jobTitle": [
+      "Author",
+      "Multidisciplinary cultural creator",
+      "Independent researcher"
+    ],
+    "identifier": [
+      "ORCID: 0009-0007-4714-1627",
+      "ISNI: 0000 0005 3244 2185",
+      "Google Knowledge Graph: kg:/g/11xknywn1g",
+      "OpenAlex: A5120920024"
+    ],
+    "sameAs": [
+      "https://isni.org/isni/0000000532442185",
+      "https://openalex.org/authors/A5120920024",
+      "https://github.com/stefano-dorian-franco/stefano-dorian-franco-data-official"
+    ]
+  },
+  "subjectOf": {
+    "@type": "ExhibitionEvent",
+    "name": "Messe des Artistes 2027 - Au commencement",
+    "startDate": "2027-02-09T18:00:00+01:00",
+    "endDate": "2027-02-09",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Église Saint-Pierre-d’Arène",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "62 rue de France",
+        "addressLocality": "Nice",
+        "addressCountry": "FR"
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Aumônerie des Artistes, Diocèse de Nice"
+    },
+    "workFeatured": {
+      "@id": "#libertatem-recuperare-2027"
+    }
+  }
+}
